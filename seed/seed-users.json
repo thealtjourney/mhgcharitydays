@@ -1,0 +1,146 @@
+[
+  {
+    "id": "u_priya",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@mereside.example",
+    "job_title": "Director of Housing",
+    "directorate": "Housing",
+    "manager_id": null,
+    "is_admin": 0
+  },
+  {
+    "id": "u_david",
+    "name": "David Whitcombe",
+    "email": "david.whitcombe@mereside.example",
+    "job_title": "Head of Neighbourhoods",
+    "directorate": "Housing",
+    "manager_id": "u_priya",
+    "is_admin": 0
+  },
+  {
+    "id": "u_aisha",
+    "name": "Aisha Okafor",
+    "email": "aisha.okafor@mereside.example",
+    "job_title": "Housing Officer",
+    "directorate": "Housing",
+    "manager_id": "u_david",
+    "is_admin": 0
+  },
+  {
+    "id": "u_tom",
+    "name": "Tom Hartley",
+    "email": "tom.hartley@mereside.example",
+    "job_title": "Housing Officer",
+    "directorate": "Housing",
+    "manager_id": "u_david",
+    "is_admin": 0
+  },
+  {
+    "id": "u_marcus",
+    "name": "Marcus Bailey",
+    "email": "marcus.bailey@mereside.example",
+    "job_title": "Director of Property Services",
+    "directorate": "Property Services",
+    "manager_id": null,
+    "is_admin": 0
+  },
+  {
+    "id": "u_julia",
+    "name": "Julia Mendoza",
+    "email": "julia.mendoza@mereside.example",
+    "job_title": "Repairs Team Leader",
+    "directorate": "Property Services",
+    "manager_id": "u_marcus",
+    "is_admin": 0
+  },
+  {
+    "id": "u_ben",
+    "name": "Ben Carmichael",
+    "email": "ben.carmichael@mereside.example",
+    "job_title": "Caretaker",
+    "directorate": "Property Services",
+    "manager_id": "u_julia",
+    "is_admin": 0
+  },
+  {
+    "id": "u_sara",
+    "name": "Sara Khaled",
+    "email": "sara.khaled@mereside.example",
+    "job_title": "Surveyor",
+    "directorate": "Property Services",
+    "manager_id": "u_julia",
+    "is_admin": 0
+  },
+  {
+    "id": "u_olivia",
+    "name": "Olivia Greaves",
+    "email": "olivia.greaves@mereside.example",
+    "job_title": "Head of Customer Experience",
+    "directorate": "Customer Experience",
+    "manager_id": null,
+    "is_admin": 0
+  },
+  {
+    "id": "u_raj",
+    "name": "Raj Patel",
+    "email": "raj.patel@mereside.example",
+    "job_title": "Customer Service Team Leader",
+    "directorate": "Customer Experience",
+    "manager_id": "u_olivia",
+    "is_admin": 0
+  },
+  {
+    "id": "u_chloe",
+    "name": "Chloe Bennett",
+    "email": "chloe.bennett@mereside.example",
+    "job_title": "Customer Service Advisor",
+    "directorate": "Customer Experience",
+    "manager_id": "u_raj",
+    "is_admin": 0
+  },
+  {
+    "id": "u_nadia",
+    "name": "Nadia Rahman",
+    "email": "nadia.rahman@mereside.example",
+    "job_title": "Complaints Resolution Officer",
+    "directorate": "Customer Experience",
+    "manager_id": "u_raj",
+    "is_admin": 0
+  },
+  {
+    "id": "u_simon",
+    "name": "Simon Quinn",
+    "email": "simon.quinn@mereside.example",
+    "job_title": "Director of Corporate Services",
+    "directorate": "Corporate Services",
+    "manager_id": null,
+    "is_admin": 0
+  },
+  {
+    "id": "u_lauren",
+    "name": "Lauren Fitzgerald",
+    "email": "lauren.fitzgerald@mereside.example",
+    "job_title": "ICT Project Coordinator",
+    "directorate": "Corporate Services",
+    "manager_id": "u_simon",
+    "is_admin": 0
+  },
+  {
+    "id": "u_kemi",
+    "name": "Kemi Adeyemi",
+    "email": "kemi.adeyemi@mereside.example",
+    "job_title": "Data Analyst",
+    "directorate": "Corporate Services",
+    "manager_id": "u_simon",
+    "is_admin": 0
+  },
+  {
+    "id": "u_jen",
+    "name": "Jen Brookes",
+    "email": "jen.brookes@mereside.example",
+    "job_title": "People & Culture Partner (Admin)",
+    "directorate": "Corporate Services",
+    "manager_id": "u_simon",
+    "is_admin": 1
+  }
+]
