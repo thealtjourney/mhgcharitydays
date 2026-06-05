@@ -26,6 +26,7 @@ export function AppHeader() {
           <NavLink href="/">Home</NavLink>
           <NavLink href="/listings">Browse</NavLink>
           <NavLink href="/dashboard">Dashboard</NavLink>
+          <NavLink href="/ideas">Ideas</NavLink>
           {manager && <NavLink href="/approvals">Approvals</NavLink>}
           {admin && <NavLink href="/admin">Admin</NavLink>}
         </nav>
